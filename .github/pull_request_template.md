@@ -39,7 +39,8 @@ exactly one of these labels. Remove this section in other repositories.
   `@pytest.mark.unreleased("<service>")`).
 - `e2e: not needed`: fill in the `E2E:` line with why (refactor, docs, CI, no behaviour change...).
 The promotion's release summary lists the suite PRs linked here.
-How to test a change end to end: swish-charge/central-system-end-to-end-testing, docs/testing-changes.md
+How to test a change end to end: the Confluence page "E2E: Testing a change before it's merged",
+https://swishforgood.atlassian.net/wiki/spaces/Ocpp/pages/760610838
 -->
 
 - **Suite PR or branch:** <!-- https://github.com/swish-charge/central-system-end-to-end-testing/pull/<number> -->
